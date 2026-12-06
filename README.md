@@ -73,6 +73,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0076-minimum-window-substring](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0076-minimum-window-substring) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0128-longest-consecutive-sequence](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0141-linked-list-cycle) |
 ## String
 |  |
@@ -166,6 +167,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0128-longest-consecutive-sequence](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0136-single-number) |
 ## Trie
 |  |
@@ -536,4 +538,8 @@ Solutions are automatically synced from LeetCode using LeetHub.
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0124-binary-tree-maximum-path-sum) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
