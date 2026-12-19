@@ -77,6 +77,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0127-word-ladder](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0133-clone-graph) |
+| [0138-copy-list-with-random-pointer](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0141-linked-list-cycle) |
 ## String
 |  |
@@ -234,6 +235,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0138-copy-list-with-random-pointer](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0141-linked-list-cycle) |
 | [0206-reverse-linked-list](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0206-reverse-linked-list) |
 ## Recursion
