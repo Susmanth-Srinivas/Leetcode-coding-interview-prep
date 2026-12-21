@@ -79,6 +79,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0133-clone-graph](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0141-linked-list-cycle) |
+| [0146-lru-cache](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0146-lru-cache) |
 ## String
 |  |
 | ------- |
@@ -240,6 +241,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0138-copy-list-with-random-pointer](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0138-copy-list-with-random-pointer) |
 | [0141-linked-list-cycle](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0141-linked-list-cycle) |
 | [0143-reorder-list](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0143-reorder-list) |
+| [0146-lru-cache](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0146-lru-cache) |
 | [0206-reverse-linked-list](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0206-reverse-linked-list) |
 ## Recursion
 |  |
@@ -580,4 +582,12 @@ Solutions are automatically synced from LeetCode using LeetHub.
 |  |
 | ------- |
 | [0133-clone-graph](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0133-clone-graph) |
+## Design
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0146-lru-cache) |
+## Doubly-Linked List
+|  |
+| ------- |
+| [0146-lru-cache](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0146-lru-cache) |
 <!---LeetCode Topics End-->
