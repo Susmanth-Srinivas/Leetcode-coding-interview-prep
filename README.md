@@ -78,6 +78,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0128-longest-consecutive-sequence](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0138-copy-list-with-random-pointer) |
+| [0139-word-break](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0139-word-break) |
 | [0141-linked-list-cycle](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0141-linked-list-cycle) |
 | [0146-lru-cache](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0146-lru-cache) |
 ## String
@@ -118,6 +119,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0126-word-ladder-ii](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0139-word-break) |
 | [0171-excel-sheet-column-number](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0171-excel-sheet-column-number) |
 ## Array
 |  |
@@ -179,10 +181,12 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0130-surrounded-regions](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0136-single-number) |
+| [0139-word-break](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0139-word-break) |
 ## Trie
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0139-word-break) |
 ## Stack
 |  |
 | ------- |
@@ -288,10 +292,12 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0131-palindrome-partitioning) |
+| [0139-word-break](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0139-word-break) |
 ## Memoization
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0139-word-break) |
 ## String Matching
 |  |
 | ------- |
@@ -590,4 +596,8 @@ Solutions are automatically synced from LeetCode using LeetHub.
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0146-lru-cache) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
