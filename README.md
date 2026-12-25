@@ -186,6 +186,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0137-single-number-ii](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0140-word-break-ii) |
+| [0162-find-peak-element](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0162-find-peak-element) |
 ## Trie
 |  |
 | ------- |
@@ -320,6 +321,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0069-sqrtx](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0162-find-peak-element](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0162-find-peak-element) |
 ## Bit Manipulation
 |  |
 | ------- |
