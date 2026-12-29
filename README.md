@@ -57,6 +57,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0070-climbing-stairs](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0070-climbing-stairs) |
 | [0089-gray-code](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0089-gray-code) |
 | [0096-unique-binary-search-trees](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0096-unique-binary-search-trees) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0171-excel-sheet-column-number](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0171-excel-sheet-column-number) |
 ## Hash Table
 |  |
@@ -187,6 +188,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0137-single-number-ii](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0140-word-break-ii) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0162-find-peak-element](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0162-find-peak-element) |
 ## Trie
 |  |
@@ -208,6 +210,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0143-reorder-list](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0143-reorder-list) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0145-binary-tree-postorder-traversal) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0155-min-stack) |
 ## Two Pointers
 |  |
