@@ -190,6 +190,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0139-word-break](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0140-word-break-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0162-find-peak-element) |
 ## Trie
 |  |
@@ -332,6 +333,7 @@ Solutions are automatically synced from LeetCode using LeetHub.
 | [0069-sqrtx](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0069-sqrtx) |
 | [0074-search-a-2d-matrix](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0074-search-a-2d-matrix) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0153-find-minimum-in-rotated-sorted-array](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/Susmanth-Srinivas/Leetcode-coding-interview-prep/tree/master/0162-find-peak-element) |
 ## Bit Manipulation
 |  |
